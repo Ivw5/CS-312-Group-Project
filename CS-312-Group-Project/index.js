@@ -41,6 +41,10 @@ app.get('/', (req, res) => {
     res.render('index');
 });
 
+app.get('/profile', (_req, res) => {
+    res.sendFile(path.join(__dirname, 'public', 'profile.html'));
+});
+
 app.get('/addrecipe', (req, res) => {
     res.render('addrecipe', {
         values: {},

@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#254b39">
+  <title>Create a demo profile | Stir Social</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body data-page="register">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Stir Social home"><span class="brand-mark" aria-hidden="true">s.</span>stir social<span class="brand-dot">.</span></a>
+    <nav aria-label="Main navigation">
+      
+        <a class="nav-link" href="index.html" >Home</a>
+      
+        <a class="nav-link" href="recipes.html" >Browse recipes</a>
+      
+        <a class="nav-link" href="profile.html" >My profile</a>
+      
+        <a class="nav-link" href="login.html" >Log in</a>
+      
+    </nav>
+    <a class="button button-small" href="addrecipe.html" >+ Share a recipe</a>
+  </header>
+
+<main class="inner-page account-page">
+  <h1>Create a demo profile</h1>
+  <p>Enter a display name to use a demo profile in this browser.</p>
+  <p id="account-status" role="status"></p>
+  <form class="recipe-form" id="demo-form">
+    <div class="recipe-field"><label for="display-name">Display name</label><input id="display-name" name="displayName" autocomplete="nickname" maxlength="50" required></div>
+    <button class="button" type="submit">Create demo profile</button>
+  </form>
+  <p class="account-link">Already have an account? <a href="login.html">Log in</a>.</p>
+</main>
+<footer><a class="footer-brand" href="index.html">stir social.</a><p>A little community. A lot of good food.</p><span>Made for sharing.</span></footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>
+
