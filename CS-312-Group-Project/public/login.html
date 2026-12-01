@@ -26,17 +26,17 @@
   </header>
 
 <main class="inner-page account-page">
-  <h1>Log in</h1>
-  <p>Enter a display name to use a demo profile in this browser.</p>
-  <p id="account-status" role="status"></p>
-  <form class="recipe-form" id="demo-form">
-    <div class="recipe-field"><label for="display-name">Display name</label><input id="display-name" name="displayName" autocomplete="nickname" maxlength="50" required></div>
-    <button class="button" type="submit">Log in</button>
-  </form>
-  <p class="account-link">New to Stir Social? <a href="register.html">Create a demo profile</a>.</p>
+  <h1>Log in</h1><p>Stir Social accounts are saved in PostgreSQL.</p>
+  <p id="account-status" role="alert"></p>
+  <form class="recipe-form" id="phase2-account-form">
+   
+   <div class="recipe-field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+   <div class="recipe-field"><label for="password">Password</label><input id="password" name="password" type="password" minlength="8" required></div>
+   <button class="button" type="submit">Log in</button>
+  </form><p class="account-link"><a href="register.html">New here? Create an account</a></p>
 </main>
 <footer><a class="footer-brand" href="index.html">stir social.</a><p>A little community. A lot of good food.</p><span>Made for sharing.</span></footer>
-<script type="module" src="site.js"></script>
+<script type="module" src="phase2-client.js"></script>
 </body>
 </html>
 
